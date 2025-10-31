@@ -1,0 +1,10 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+# Etherscan API configuration for Base
+# Get your free API key from: https://basescan.org/apis
+ etherscan_api_key = "RFPYC6UX9T3SXP8X3DG411WWMPRSKTBZE7"
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
